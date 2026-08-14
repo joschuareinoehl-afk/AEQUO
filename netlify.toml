@@ -1,0 +1,11 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# SPA fallback: any route that isn't a real file goes to index.html.
+# We don't use client-side routing yet (Stage 1), but this is here
+# so it's already correct once we add react-router in a later stage.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
