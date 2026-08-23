@@ -9,6 +9,7 @@ import Home from "./components/screens/Home.jsx";
 import Discover, { PartnerProfile } from "./components/screens/Discover.jsx";
 import Connect, { MemberProfile } from "./components/screens/Connect.jsx";
 import Community from "./components/screens/Community.jsx";
+import Explore from "./components/screens/Explore.jsx";
 import Nutrition from "./components/screens/Nutrition.jsx";
 import Membership from "./components/screens/Membership.jsx";
 import Profile from "./components/screens/Profile.jsx";
@@ -41,6 +42,7 @@ function MainScreen() {
   if (state.tab === "discover") return <Discover />;
   if (state.tab === "connect") return <Connect />;
   if (state.tab === "community") return <Community />;
+  if (state.tab === "explore") return <Explore />;
   if (state.tab === "profile") return <Profile />;
   return <Home />;
 }

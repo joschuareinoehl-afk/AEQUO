@@ -4,6 +4,7 @@ import { useAppState, useAppDispatch } from "../../state/store.jsx";
 
 const TABS = [
   { key: "home", label: "Home", icon: "home" },
+  { key: "explore", label: "Explore", icon: "network" },
   { key: "discover", label: "Discover", icon: "compass" },
   { key: "connect", label: "Connect", icon: "users" },
   { key: "community", label: "Community", icon: "calendar" },

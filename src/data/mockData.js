@@ -31,6 +31,20 @@ export const PARTNERS = [
 ];
 export const DISCOVER_CATS = ["All","Fitness","Sport","Recovery","Wellness","Nutrition","Restaurants","Nature","Events","Vitamin & Wellness","Lifestyle"];
 
+// The eight core life areas — the foundation of both the Hero globe and
+// the Explore life map. One shared source so both stay in sync, and each
+// carries its own accent color for the map's cluster-coloring system.
+export const PILLARS = [
+  {key:"move",label:"Move",icon:"activity",color:"#E0653A",partnerCats:["Fitness","Sport"]},
+  {key:"recover",label:"Recover",icon:"droplet",color:"#3D8FA6",partnerCats:["Recovery","Vitamin & Wellness"]},
+  {key:"nutrition",label:"Nutrition",icon:"apple",color:"#C7862B",partnerCats:["Nutrition","Restaurants"]},
+  {key:"sleep",label:"Sleep",icon:"moon",color:"#5B5FA6",partnerCats:[]},
+  {key:"nature",label:"Nature",icon:"leaf",color:"#4B8B5A",partnerCats:["Nature"]},
+  {key:"social",label:"Social",icon:"users",color:"#B23D6B",partnerCats:[]},
+  {key:"culture",label:"Culture",icon:"music",color:"#8A4FC2",partnerCats:["Lifestyle","Events"]},
+  {key:"grow",label:"Grow",icon:"zap",color:"#1F8A72",partnerCats:[]}
+];
+
 export const DIETARY_PREFERENCES = [
   {key:"none",label:"No Preference"},
   {key:"vegetarian",label:"Vegetarian"},

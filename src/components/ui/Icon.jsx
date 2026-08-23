@@ -34,7 +34,10 @@ home:'<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
     shopping:'<circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>',
     handshake:'<path d="M11 17l-5-5M2 12l5-5 3 3m0 0l4-4 6 6-4 4-6-6z"/>',
     droplet:'<path d="M12 2s6 7 6 12a6 6 0 0 1-12 0c0-5 6-12 6-12z"/>',
-    briefcase:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>'
+    briefcase:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+    network:'<circle cx="12" cy="5" r="2.5"/><circle cx="5" cy="19" r="2.5"/><circle cx="19" cy="19" r="2.5"/><path d="M12 7.5v6M9.8 15.5 6.8 17.3M14.2 15.5l3 1.8M9 12h6"/>',
+    apple:'<path d="M12 21c-4 0-7-4-7-8.5C5 7 7.5 5 10 5c1 0 2 .5 2 .5s1-.5 2-.5c1.5 0 3 .8 4 2"/><path d="M15 5c0-1.5 1-3 3-3-.5 2-1.5 3-3 3z"/>',
+    music:'<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>'
 };
 
 function Icon({ name, color = "currentColor", size = 18, style }) {
